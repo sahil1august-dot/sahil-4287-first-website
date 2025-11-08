@@ -1,0 +1,423 @@
+<!-- decision-control-structure.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DECISION CONTROL STRUCTURE | C Programming Questions</title>
+</head>
+<body >
+    <img src="decision.png" alt="C Programming logo"><br>
+<br>
+<br>
+            <a href="index.html" ="title">← C Programming Questions</a>
+        </div>
+        <h2>DECISION CONTROL STRUCTURE</h2>
+           <ol "question-list">
+            <li><a href="#q1">Write a program to enter the number from the user and check it is positive or negative or 0 (zero) ?</a></li>
+            <li><a href="#q2">Enter a number from user and check it is odd or even ?</a></li>
+            <li><a href="#q3">Enter a number from the user and check that it is of 1 digit or 2 digit or 3 digit or 4 digit or 5 digit ?</a></li>
+            <li><a href="#q4">Enter a number from the user if the number is between 0 to 40 then we will print fail if the number is between 40 to 60 then we will print C grade ,if the number is between 60 to 80 than we will print B grade ,if the number is between 80 to 100 then we will print A grade and rest all number are invalid ?</a></li>
+            <li><a href="#q5">Enter a number from the user and check it is a decimal number or not ?</a></li>
+            <li><a href="#q6">Enter a number from the user if it is a negative then convert into positive and if it is positive then convert into negative often that print the number ?</a></li>
+            <li><a href="#q7">Enter a character from the user and check that it is an alphabet ?</a></li>
+            <li><a href="#q8">Enter a number from the user if the number is negative then square the number and if it is positive then increment the number 20 times ?</a></li>
+            <li><a href="#q9">Enter the number from the user it the number is negative or positive and find out of that number ?</a></li>
+            <li><a href="#q10">Enter two number from user and check which is the greater number and print the greater number ?</a></li>
+            <li><a href="#q11">Enter a number from user and check it is divisible by 4 or not ?</a></li>
+            <li><a href="#q12">Enter a four characters from users and check they are equal or not ?</a></li>
+            <li><a href="#q13">Enter three numbers from users and tell which is greater ?</a></li>
+            <li><a href="#q14">Enter a number from the user if the user enters 30 then print the month in which we have 30 days. If the enter 31 then print the month 31 days for 28, 29 print the month else everything is invalid ?</a></li>
+            <li><a href="#q15">Enter one digit number from user and print in words ?</a></li>
+            <li><a href="#q16">Enter two characters from user and check both are same or not, if not same then find out difference between them ?</a></li>
+            <li><a href="#q17">Enter three numbers from user and which is greater ?</a></li>
+            <li><a href="#q18">Enter two digit number from user and print it in word (like 50 will be five zero) ?</a></li>
+            <li><a href="#q19">Enter a character from user and it is in upper case, lower case, special characters or numbers ?</a></li>
+            <li><a href="#q20">Enter the year from user and check its leap year or not ?</a></li>
+            <li><a href="#q21">Enter date, month, year and check it is valid date or not ?</a></li>
+            <li><a href="#q22">Enter current date of DOB of user and find out difference ?</a></li>
+            <li><a href="#q23">Write a program to calculate area and perimeter of rectangle ?</a></li>
+    
+        <!-- Question & answer sections follow -->
+        <h3 id="q1">1. Write a program to enter the number from the user and check it is positive or negative or 0 (zero) ?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num > 0)
+        printf("Positive");
+    else if(num < 0)
+        printf("Negative");
+    else
+        printf("Zero");
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+
+        <h3 id="q2">2. Enter a number from user and check it is odd or even ?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num % 2 == 0)
+        printf("Even");
+    else
+        printf("Odd");
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q3">3. Enter a number from the user and check that it is of 1 digit or 2 digit or 3 digit or 4 digit or 5 digit ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num >= 0 && num < 10)
+        printf("1 digit");
+    else if(num >= 10 && num < 100)
+        printf("2 digits");
+    else if(num >= 100 && num < 1000)
+        printf("3 digits");
+    else if(num >= 1000 && num < 10000)
+        printf("4 digits");
+    else if(num >= 10000 && num < 100000)
+        printf("5 digits");
+    else
+        printf("More than 5 digits");
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <!-- Repeat for each question -->
+        <h3 id="q4">4. Enter a number from the user if the number is between 0 to 40 then we will print fail if the number is between 40 to 60 then we will print C grade ,if the number is between 60 to 80 than we will print B grade ,if the number is between 80 to 100 then we will print A grade and rest all number are invalid ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    int marks;
+    printf("Enter marks: ");
+    scanf("%d", &marks);
+    if(marks >= 0 && marks < 40)
+        printf("Fail");
+    else if(marks >= 40 && marks < 60)
+        printf("C Grade");
+    else if(marks >= 60 && marks < 80)
+        printf("B Grade");
+    else if(marks >= 80 && marks <= 100)
+        printf("A Grade");
+    else
+        printf("Invalid Marks");
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q5">5. Enter a number from the user and check it is a decimal number or not ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    float num;
+    printf("Enter a number: ");
+    scanf("%f", &num);
+    if((int)num == num)
+        printf("Not a decimal number");
+    else
+        printf("Decimal number");
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q6">6. Enter a number from the user if it is a negative then convert into positive and if it is positive then convert into negative often that print the number ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    num = -num;
+    printf("Converted number: %d", num);
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q7">7. Enter a character from the user and check that it is an alphabet ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    char ch;
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+    if((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z'))
+        printf("Alphabet");
+    else
+        printf("Not an alphabet");
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q8">8. Enter a number from the user if the number is negative then square the number and if it is positive then increment the number 20 times ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    int num, i;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num < 0)
+        printf("Square: %d", num*num);
+    else {
+        for(i=0;i<20;i++)
+            num++;
+        printf("After increment 20 times: %d", num);
+    }
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q9">9. Enter the number from the user it the number is negative or positive and find out of that number ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    printf("Absolute value: %d", abs(num));
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q10">10. Enter two number from user and check which is the greater number and print the greater number ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    int a,b;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a,&b);
+    if(a > b)
+        printf("Greater: %d", a);
+    else
+        printf("Greater: %d", b);
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q11">11. Enter a number from user and check it is divisible by 4 or not ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num % 4 == 0)
+        printf("Divisible by 4");
+    else
+        printf("Not divisible by 4");
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q12">12. Enter a four characters from users and check they are equal or not ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    char a,b,c,d;
+    printf("Enter 4 characters: ");
+    scanf(" %c %c %c %c", &a,&b,&c,&d);
+    if(a==b && b==c && c==d)
+        printf("All characters are equal");
+    else
+        printf("Characters are not equal");
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q13">13. Enter three numbers from users and tell which is greater ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    int a,b,c;
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &a,&b,&c);
+    if(a>b && a>c)
+        printf("Greatest: %d", a);
+    else if(b>c)
+        printf("Greatest: %d", b);
+    else
+        printf("Greatest: %d", c);
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q14">14.Enter a number from the user if the user enters 30 then print the month in which we have 30 days. If the enter 31 then print the month 31 days for 28, 29 print the month else everything is invalid ?
+            <pre>#include &lt;stdio.h&gt; #include &lt;conio.h&gt;
+                
+void main() {
+    int days;
+    printf("Enter number of days: ");
+    scanf("%d", &days);
+    if(days==30)
+        printf("Months: April, June, September, November");
+    else if(days==31)
+        printf("Months: January, March, May, July, August, October, December");
+    else if(days==28 || days==29)
+        printf("Month: February");
+    else
+        printf("Invalid input");
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q15">15.Enter one digit number from user and print in words ?
+                <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+               void main() {
+    int num;
+    printf("Enter one digit number: ");
+    scanf("%d", &num);
+    switch(num){
+        case 0: printf("Zero"); break;
+        case 1: printf("One"); break;
+        case 2: printf("Two"); break;
+        case 3: printf("Three"); break;
+        case 4: printf("Four"); break;
+        case 5: printf("Five"); break;
+        case 6: printf("Six"); break;
+        case 7: printf("Seven"); break;
+        case 8: printf("Eight"); break;
+        case 9: printf("Nine"); break;
+        default: printf("Invalid input");
+    }
+}<a href="decision-control-structure.html">see question list</a>
+     </pre>
+        <h3 id="q16">16.Enter two characters from user and check both are same or not, if not same then find out difference between them ?
+                <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+                    void main() {
+    char a,b;
+    printf("Enter two characters: ");
+    scanf(" %c %c", &a,&b);
+    if(a==b)
+        printf("Both characters are same");
+    else
+        printf("Difference: %d", a-b);
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q17">17.Enter three numbers from user and which is greater ?
+                <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    int a,b,c,max;
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &a,&b,&c);
+    max = (a>b) ? ((a>c)?a:c) : ((b>c)?b:c);
+    printf("Greatest: %d", max);
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q18">18.Enter two digit number from user and print it in word (like 50 will be five zero) ?
+                <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    int num, tens, ones;
+    printf("Enter two digit number: ");
+    scanf("%d", &num);
+    tens = num/10;
+    ones = num%10;
+    switch(tens){
+        case 1: printf("One "); break;
+        case 2: printf("Two "); break;
+        case 3: printf("Three "); break;
+        case 4: printf("Four "); break;
+        case 5: printf("Five "); break;
+        case 6: printf("Six "); break;
+        case 7: printf("Seven "); break;
+        case 8: printf("Eight "); break;
+        case 9: printf("Nine "); break;
+    }
+    switch(ones){
+        case 0: printf("Zero"); break;
+        case 1: printf("One"); break;
+        case 2: printf("Two"); break;
+        case 3: printf("Three"); break;
+        case 4: printf("Four"); break;
+        case 5: printf("Five"); break;
+        case 6: printf("Six"); break;
+        case 7: printf("Seven"); break;
+        case 8: printf("Eight"); break;
+        case 9: printf("Nine"); break;
+    }
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q19">19.Enter a character from user and it is in upper case, lower case, special characters or numbers ?
+                <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    char ch;
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+    if(ch>='A' && ch<='Z')
+        printf("Uppercase");
+    else if(ch>='a' && ch<='z')
+        printf("Lowercase");
+    else if(ch>='0' && ch<='9')
+        printf("Number");
+    else
+        printf("Special character");
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q20">20.Enter the year from user and check its leap year or not ?
+                <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+void main() {
+    int year;
+    printf("Enter year: ");
+    scanf("%d", &year);
+    if((year%4==0 && year%100!=0) || (year%400==0))
+        printf("Leap year");
+    else
+        printf("Not a leap year");
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q21">21.Enter date, month, year and check it is valid date or not ?
+                <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main() {
+    int d,m,y,valid=1;
+    printf("Enter date, month, year: ");
+    scanf("%d %d %d",&d,&m,&y);
+    if(m<1 || m>12) valid=0;
+    if(d<1) valid=0;
+    if(m==2){
+        int leap = ((y%4==0 && y%100!=0) || (y%400==0));
+        if((leap && d>29) || (!leap && d>28)) valid=0;
+    }
+    else if(m==4||m==6||m==9||m==11){
+        if(d>30) valid=0;
+    } else if(d>31) valid=0;
+    if(valid) printf("Valid date");
+    else printf("Invalid date");
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q22">22.Enter current date of DOB of user and find out difference ?
+                <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+void main() {
+    int bd, bm, by, cd, cm, cy, age;
+    printf("Enter DOB (dd mm yyyy): ");
+    scanf("%d %d %d",&bd,&bm,&by);
+    printf("Enter current date (dd mm yyyy): ");
+    scanf("%d %d %d",&cd,&cm,&cy);
+    age = cy - by;
+    if(cm<bm || (cm==bm && cd<bd)) age--;
+    printf("Age: %d years", age);
+}
+<a href="decision-control-structure.html">see question list</a>
+</pre>
+        <h3 id="q23">23.Write a program to calculate area and perimeter of rectangle ?
+                <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+void main() {
+    float l,w;
+    printf("Enter length and width: ");
+    scanf("%f %f",&l,&w);
+    printf("Area: %.2f\n", l*w);
+    printf("Perimeter: %.2f", 2*(l+w));
+}
+<a href="decision-control-structure.html">see question list</a>
+    </pre>
+            
+        <!-- ...plus similar sections for the remaining questions ... -->
+    </div>
+
+</body>
+</html>

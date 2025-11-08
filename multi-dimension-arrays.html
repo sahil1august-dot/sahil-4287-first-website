@@ -1,0 +1,147 @@
+<!-- multi-dimension-arrays.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MULTI-DIMENSION ARRAYS | C Programming Questions</title>
+</head>
+<body>
+    <img src="mutli.png" alt="C Programming logo"><br>
+<br>
+<br>
+            <a href="index.html">← C Programming Questions</a>
+        </div>
+        <h2>MULTI-DIMENSION ARRAYS</h2>
+        <ol "question-list">
+            <li><a href="#q1">Enter the four number from user and print it into matrix</a></li>
+            <li><a href="#q2">Enter the matrix from and transpose them ?</a></li>
+            <li><a href="#q3">Enter 2 matrix from user and add them ?</a></li>
+            <li><a href="#q4">Enter 2 matrix from user and subtract them ?</a></li>
+            <li><a href="#q5">Enter 2 matrix from user and multiply them ?</a></li>
+    
+        <h3 id="q1">1. Enter the four number from user and print it into matrix</h3>
+        <pre>#include &lt;stdio.h&gt;
+#include <stdio.h>
+void main() {
+    int mat[2][2], i, j;
+    printf("Enter 4 numbers: ");
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++){
+            scanf("%d", &mat[i][j]);
+        }
+    }
+    printf("Matrix:\n");
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++){
+            printf("%d\t", mat[i][j]);
+        }
+        printf("\n");
+    }
+}
+<a href="multi-dimension-arrays.html">see question list </a>
+</pre>
+        <h3 id="q2">2. Enter the matrix from and transpose them ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+#include <stdio.h>
+void main() {
+    int mat[2][2], trans[2][2], i, j;
+    printf("Enter 4 numbers for 2x2 matrix: ");
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++){
+            scanf("%d",&mat[i][j]);
+            trans[j][i] = mat[i][j];
+        }
+    }
+    printf("Transpose Matrix:\n");
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++){
+            printf("%d\t", trans[i][j]);
+        }
+        printf("\n");
+    }
+}
+<a href="multi-dimension-arrays.html">see question list </a>
+</pre>
+        <h3 id="q3">3. Enter 2 matrix from user and add them ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+#include <stdio.h>
+void main() {
+    int a[2][2], b[2][2], sum[2][2], i, j;
+    printf("Enter 4 numbers for first matrix: ");
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            scanf("%d",&a[i][j]);
+    printf("Enter 4 numbers for second matrix: ");
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            scanf("%d",&b[i][j]);
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            sum[i][j] = a[i][j] + b[i][j];
+    printf("Sum Matrix:\n");
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++)
+            printf("%d\t", sum[i][j]);
+        printf("\n");
+    }
+}
+<a href="multi-dimension-arrays.html">see question list </a>
+</pre>
+        <h3 id="q4">4. Enter 2 matrix from user and subtract them ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+#include <stdio.h>
+void main() {
+    int a[2][2], b[2][2], sub[2][2], i, j;
+    printf("Enter 4 numbers for first matrix: ");
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            scanf("%d",&a[i][j]);
+    printf("Enter 4 numbers for second matrix: ");
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            scanf("%d",&b[i][j]);
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            sub[i][j] = a[i][j] - b[i][j];
+    printf("Subtraction Matrix:\n");
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++)
+            printf("%d\t", sub[i][j]);
+        printf("\n");
+    }
+}
+<a href="multi-dimension-arrays.html">see question list </a>
+</pre>
+        <h3 id="q5">5. Enter 2 matrix from user and multiply them ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+#include <stdio.h>
+void main() {
+    int a[2][2], b[2][2], mul[2][2], i, j, k;
+    printf("Enter 4 numbers for first matrix: ");
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            scanf("%d",&a[i][j]);
+    printf("Enter 4 numbers for second matrix: ");
+    for(i=0;i<2;i++)
+        for(j=0;j<2;j++)
+            scanf("%d",&b[i][j]);
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++){
+            mul[i][j]=0;
+            for(k=0;k<2;k++)
+                mul[i][j] += a[i][k]*b[k][j];
+        }
+    }
+    printf("Multiplication Matrix:\n");
+    for(i=0;i<2;i++){
+        for(j=0;j<2;j++)
+            printf("%d\t", mul[i][j]);
+        printf("\n");
+    }
+}
+<a href="multi-dimension-arrays.html">see question list </a>
+</pre>
+    </div>
+</body>
+</html>

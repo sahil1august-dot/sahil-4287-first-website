@@ -1,0 +1,508 @@
+<!-- strings.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STRINGS | C Programming Questions</title>
+</head>
+<body>
+  <img src="string.png" alt="C Programming logo"><br>
+<br>
+<br>
+            <a href="index.html">← C Programming Questions</a>
+        </div>
+        <h2>STRINGS</h2>
+        <ol "question-list">
+            <li><a href="#q1">Enter a string from user and convert in uppercase ?</a></li>
+            <li><a href="#q2">Enter a string from user and convert into lowercase ?</a></li>
+            <li><a href="#q3">Enter a string from user and convert into sentence case ?</a></li>
+            <li><a href="#q4">Enter a string from user and convert into title case ?</a></li>
+            <li><a href="#q5">Enter a string from user and convert into toggle case ?</a></li>
+            <li><a href="#q6">Enter a string from user and final length of the string ?</a></li>
+            <li><a href="#q7">Enter a string from user and compare those string ?</a></li>
+            <li><a href="#q8">Enter a string from user and concatenate the string ?</a></li>
+            <li><a href="#q9">Enter a string from user and copy that string into another string ?</a></li>
+            <li><a href="#q10">Enter the string from user ,enter a number from user ,if the user enter 0 then you will print first character of string ,if the user enter 1 then you will print second character of string ,if user enter 2 then you will print third character of string ,if user enter 3 then you point fourth character of string and if out of string then you will print out of bound ?</a></li>
+            <li><a href="#q11">Enter the string from user and print each character in new line ?</a></li>
+            <li><a href="#q12">Enter the string from user and copy reverse order into another string ?</a></li>
+            <li><a href="#q13">Enter two string from user and print difference each character ?</a></li>
+            <li><a href="#q14">Enter the string from user and enter a character , it is exist or not ?</a></li>
+            <li><a href="#q15">Enter the string from user and enter a character if it is exist then print the bound number ?</a></li>
+            <li><a href="#q16">Enter the string from user and count all vowels ?</a></li>
+            <li><a href="#q17">Enter the string from user and enter bound number and print character on that bound ?</a></li>
+            <li><a href="#q18">String palindrome example (using reverse) ?</a></li>
+            <li><a href="#q19">Enter the data from user the data consist of roll no. ,name ,class , marks of 5 subjects ?</a></li>
+        <!-- Template for a few -->
+        <h3 id="q1">1. Enter a string from user and convert in uppercase ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+void main(){
+  char str[50];
+  int i;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  for(i=0;str[i];i++){
+    if(str[i]>='a'&& str[i]<='z'){
+      str[i]=str[i]-32;
+    }
+  }
+  printf("Here is the uppercase version of it: %s",str);
+  getch();
+}
+<a href="strings.html">see question list </a>
+</pre>
+        <h3 id="q2">2. Enter a string from user and convert into lowercase ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+void main(){
+  char str[50];
+  int i;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  for(i=0;str[i];i++){
+    if(str[i]>='A'&& str[i]<='Z'){
+      str[i]=str[i]+32;
+    }
+  }
+  printf("Here is the lowercase version of it: %s",str);
+  getch();
+}
+<a href="strings.html">see question list </a>
+</pre>
+        <h3 id="q3">3. Enter a string from user and convert into sentence case ?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+void main(){
+  char str[50];
+  int i;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  if(str[0]>='a' && str[0]<='z')str[0]=str[0]-32;
+  for(i=0;str[i];i++){
+    if(str[i-1]=='.' && str[i]>='a'&& str[i]<='z'){
+      str[i]=str[i]-32;
+    }
+  }
+  printf("Sentence Case: %s",str);
+  getch();
+}
+<a href="strings.html">see question list </a>
+</pre>
+        <h3 id="q4">4. Enter a string from user and convert into title case ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+void main(){
+  char str[50];
+  int i;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  if(str[0]>='a' && str[0]<='z')str[0]=str[0]-32;
+  for(i=0;str[i];i++){
+    if((str[i-1]==' ' && str[i]>='a'&& str[i]<='z')||(str[i-1]=='.' && str[i]>='a'&& str[i]<='z')){
+      str[i]=str[i]-32;
+    }
+  }
+  printf("Title Case: %s",str);
+  getch();
+}
+<a href="strings.html">see question list </a>
+</pre>
+        <h3 id="q5">5. Enter a string from user and convert into title case ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+
+void main(){
+  char str[50];
+  int i,l;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  l=strlen(str);
+  for(i=0;i<l;i+=2){
+    if((str[i]<='Z'&& str[i]>='A')|| (str[i]>='a' && str[i]<='z')){
+      if (str[i]<='Z' && str[i]>='A')str[i]=str[i]+32;
+      else if (str[i]<='z' && str[i]>='a')str[i]=str[i]-32;
+    }
+    if(i%3==0)i=i+2;
+  }
+  puts(str);
+  getch();
+}
+
+<a href="strings.html">see question list </a>
+</pre>
+        <h3 id="q6">6. Enter a string from user and final length of the string ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+void main(){
+  char str[50];
+  int l;
+  clrscr();
+  printf("Enter the string you like: ");
+  gets(str);
+  l=strlen(str);
+  printf("The final length of your string is %d",l);
+  getch();
+}
+
+<a href="strings.html">see question list </a>
+</pre>
+        <h3 id="q7">7. Enter a string from user and compare those string ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+void main(){
+  char str1[50],str2[50];
+  int l;
+  clrscr();
+  printf("Enter the string 1: ");
+  gets(str1);
+  printf("Enter the string 2: ");
+  gets(str2);
+  l=strcmp(str1,str2);
+  if(l==0)printf("Both strings are same");
+  else printf("Both strings are different");
+  getch();
+}
+<a href="strings.html">see question list </a>
+
+</pre>
+        <h3 id="q8">8. Enter a string from user and concatenate the string ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+void main(){
+  char str1[50],str2[50];
+  clrscr();
+  printf("Enter the string1: ");
+  gets(str1);
+  printf("Enter the string2: ");
+  gets(str2);
+  strcat(str1,str2);
+  printf("Your final string is %s",str1);
+  getch();
+}
+<a href="strings.html">see question list </a>
+</pre>
+        <h3 id="q9">9. Enter a string from user and copy that string into another string ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+void main(){
+  char str1[50],str2[50];
+  clrscr();
+  printf("Enter the string1 you like: ");
+  gets(str1);
+  strcpy(str2,str1);
+  printf("Copied string2:  %s",str2);
+  getch();
+}
+<a href="strings.html">see question list </a>
+
+</pre>
+        <h3 id="q10">10. Enter the string from user ,enter a number from user ,if the user enter 0 then you will print first character of string ,if the user enter 1 then you will print second character of string ,if user enter 2 then you will print third character of string ,if user enter 3 then you point fourth character of string and if out of string then you will print out of bound ?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+void main() {
+    char str[100]; 
+    int index;    
+    printf("Enter a string: ");
+    fgets(str, sizeof(str), stdin); // Read the string, including spaces
+    str[strcspn(str, "\n")] = 0; 
+    printf("Enter a number (index): ");
+    scanf("%d", &index);
+
+    if (index >= 0 && index < strlen(str)) {
+        printf("Character at index %d: %c\n", index, str[index]);
+    } else {
+        printf("Out of bounds\n");
+    }
+}
+<a href="strings.html">see question list </a>
+</pre>
+        <h3 id="q11">11. Enter the string from user and print each character in new line ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+void main() {
+    char str[100]; 
+    int i;
+
+    printf("Enter a string: ");
+    scanf("%s", str); 
+    for (i = 0; str[i] != '\0'; i++) {
+        printf("%c\n", str[i]); 
+    }
+
+  
+}
+<a href="strings.html">see question list </a>
+
+</pre>
+        <h3 id="q12">12. Enter the string from user and copy reverse order into another string ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+void main() {
+    char original_str[100]; 
+    char reversed_str[100]; 
+    int length;
+    int i, j;
+    printf("Enter a string: ");
+    if (fgets(original_str, sizeof(original_str), stdin) != NULL) {
+        
+        original_str[strcspn(original_str, "\n")] = 0;
+    }
+    length = strlen(original_str);
+    j = 0; 
+    for (i = length - 1; i >= 0; i--) {
+        reversed_str[j] = original_str[i];
+        j++;
+    }
+    reversed_str[j] = '\0'; 
+
+    printf("Original string: %s\n", original_str);
+    printf("Reversed string: %s\n", reversed_str);
+
+}
+
+<a href="strings.html">see question list </a>
+</pre>
+        <h3 id="q13">13. Enter two string from user and print difference each character ?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+
+
+
+void main() {
+    char str1[100]; 
+    char str2[100]; 
+    int i = 0;     
+
+    printf("Enter the first string: ");
+    fgets(str1, sizeof(str1), stdin); 
+    str1[strcspn(str1, "\n")] = 0; 
+
+    printf("Enter the second string: ");
+    fgets(str2, sizeof(str2), stdin); 
+    str2[strcspn(str2, "\n")] = 0; 
+
+    printf("\nCharacter differences:\n");
+    while (str1[i] != '\0' && str2[i] != '\0') {
+        printf("Character '%c' (ASCII %d) in string 1 vs '%c' (ASCII %d) in string 2: Difference = %d\n",
+               str1[i], str1[i], str2[i], str2[i], str1[i] - str2[i]);
+        i++;
+    }
+
+    while (str1[i] != '\0') {
+        printf("Character '%c' (ASCII %d) in string 1 has no corresponding character in string 2.\n", str1[i], str1[i]);
+        i++;
+    }
+
+    while (str2[i] != '\0') {
+        printf("Character '%c' (ASCII %d) in string 2 has no corresponding character in string 1.\n", str2[i], str2[i]);
+        i++;
+    }
+
+}
+<a href="strings.html">see question list </a>
+
+</pre>
+        <h3 id="q14">14. Enter the string from user and enter a character , it is exist or not ?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+void main(){
+    char str[100];
+    char ch;      
+    int found = 0; 
+    int i;       
+  
+    printf("Enter a string: ");
+    fgets(str, sizeof(str), stdin); 
+    
+    str[strcspn(str, "\n")] = 0;
+ 
+    printf("Enter a character to search for: ");
+    scanf(" %c", &ch); // Read a single character, note the space before %c to consume any leftover newline
+
+    for (i = 0; i < strlen(str); i++) {
+        if (str[i] == ch) {
+            found = 1; 
+            break;     
+        }
+    }
+
+    if (found == 1) {
+        printf("The character '%c' exists in the string.\n", ch);
+    } else {
+        printf("The character '%c' does not exist in the string.\n", ch);
+    }
+}
+<a href="strings.html">see question list </a>
+
+</pre>
+        <h3 id="q15">15.Enter the string from user and enter a character if it is exist then print the bound number ?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+
+
+void main() {
+    char str[100]; 
+    char ch;       
+    char *ptr;     
+    printf("Enter a string: ");
+   
+    fgets(str, sizeof(str), stdin);
+    str[strcspn(str, "\n")] = 0;
+
+    printf("Enter a character to search: ");
+    scanf(" %c", &ch); // Note the space before %c to consume any leftover newline
+    ptr = strchr(str, ch);
+
+    if (ptr != NULL) {
+     
+     int index = ptr - str;
+        printf("The character '%c' exists at index (bound number): %d\n", ch, index);
+    } else {
+        printf("The character '%c' does not exist in the string.\n", ch);
+    }
+
+}
+<a href="strings.html">see question list </a>
+
+</pre>ls 
+        <h3 id="q16">16. Enter the string from user and count all vowe?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+
+int countVowels(char str[]);
+
+void main() {
+    char sentence[100]; 
+    int vowels_count;
+
+    printf("Enter a sentence: \\n");
+    
+    fgets(sentence, sizeof(sentence), stdin);
+
+    vowels_count = countVowels(sentence);
+
+    printf("Number of vowels in the string: %d\\n", vowels_count);
+
+}
+int countVowels(char str[]) {
+    int count = 0;
+    int i = 0;
+    char ch; 
+    while (str[i] != '\\0') {
+        ch = tolower(str[i]); 
+        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {
+            count++;
+        }
+        i++;
+    }
+   
+}
+<a href="strings.html">see question list </a>
+</pre>
+        <h3 id="q17">17. Enter the string from user and enter bound number and print character on that bound ?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+
+void main(){
+    char inputString[100]; 
+    int index;
+    int stringLength;
+
+    
+    printf("Enter a string: ");
+    fgets(inputString, sizeof(inputString), stdin);
+
+    
+    stringLength = strlen(inputString);
+    if (stringLength > 0 && inputString[stringLength - 1] == '\n') {
+        inputString[stringLength - 1] = '\0';
+        stringLength--; 
+    }
+
+    printf("Enter the index (0-based) of the character you want to print: ");
+    scanf("%d", &index);
+
+    if (index >= 0 && index < stringLength) {
+        printf("The character at index %d is: %c\n", index, inputString[index]);
+    } else {
+        printf("Error: Invalid index. The index must be between 0 and %d.\n", stringLength - 1);
+    }
+
+    
+}
+<a href="strings.html">see question list </a>
+</pre>
+        <h3 id="q18">18. String palindrome example (using reverse) ?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+
+void main(){
+  char str[50];
+  int i, len, flag=0;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  len = strlen(str);
+  for(i=0;i<len/2;i++){
+    if(str[i]!=str[len-i-1]){
+      flag=1;
+      break;
+    }
+  }
+  if(flag==0)printf("Palindrome String");
+  else printf("Not a Palindrome String");
+  getch();
+}
+<a href="strings.html">see question list </a>
+</pre>
+        <h3 id="q19">19. Enter the data from user the data consist of roll no. ,name ,class , marks of 5 subjects ?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt; #include &lt; string.h&gt;
+
+
+struct Student {
+    int roll_no;
+    char name[50];
+    char student_class[20]; 
+    int marks[5];
+};
+
+void main() {
+    struct Student s; 
+
+    
+    printf("Enter Roll Number: ");
+    scanf("%d", &s.roll_no);
+
+    printf("Enter Name: ");
+    scanf(" %[^\n]s", s.name); 
+
+    printf("Enter Class: ");
+    scanf(" %[^\n]s", s.student_class);
+
+    printf("Enter marks for 5 subjects:\n");
+    for (int i = 0; i < 5; i++) {
+        printf("Subject %d: ", i + 1);
+        scanf("%d", &s.marks[i]);
+    }
+
+    printf("\n--- Student Details ---\n");
+    printf("Roll Number: %d\n", s.roll_no);
+    printf("Name: %s\n", s.name);
+    printf("Class: %s\n", s.student_class);
+    printf("Marks:\n");
+    for (int i = 0; i < 5; i++) {
+        printf("Subject %d: %d\n", i + 1, s.marks[i]);
+    } 
+}
+<a href="strings.html">see question list </a>
+</pre>
+        <!-- More questions in same format -->
+    </div>
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!-- single-dimension-arrays.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SINGLE DIMENSION ARRAYS | C Programming Questions</title>
+</head>
+<body>
+    <img src="single.png" alt="C Programming logo"><br>
+<br>
+<br>
+            <a href="index.html">← C Programming Questions</a>
+        </div>
+        <h2>SINGLE DIMENSION ARRAYS</h2>
+        <ol "question-list">
+            <li><a href="#q1">Enter an array from user and display all the value ?</a></li>
+            <li><a href="#q2">Enter an array from user and print the array in reverse order ?</a></li>
+            <li><a href="#q3">Enter an array from user and copy the array into second array ?</a></li>
+            <li><a href="#q4">Enter an array from user and copy it into another array in reverse order ?</a></li>
+            <li><a href="#q5">Enter an array from user and print the number which is even ?</a></li>
+            <li><a href="#q6">Enter an array from user and print the number which is positive ?</a></li>
+            <li><a href="#q7">Enter an array from user and square all the values of array ?</a></li>
+            <li><a href="#q8">Enter 5 values of array from user and print odd number of array ?</a></li>
+            <li><a href="#q9">Enter 5 values of array from user and add all values ?</a></li>
+            <li><a href="#q10">Enter 5 values of array from user, enter a value from user and search this value in array, if value is found then print “found” or not then print “not found”?</a></li>
+            <li><a href="#q11">Enter five values of array and sort in ascending order ?</a></li>
+            <li><a href="#q12">Find maximum values of array ?</a></li>
+            <li><a href="#q13">Find minimum values of array ?</a></li>
+   
+        <!-- Template for questions -->
+        <h3 id="q1">1. Enter an array from user and display all the value ?</h3>
+        <pre >#include &lt;stdio.h&gt;
+
+void main()  {
+    int array[5], i;
+    printf("Q1 - Enter 5 array elements: ");
+    for (i = 0; i < 5; i++) scanf("%d", &array[i]);
+    printf("Array elements: ");
+    for (i = 0; i < 5; i++) printf("%d ", array[i]);
+    printf("\n");
+}
+ <a href="single-dimension-arrays.html"> see question list </a>
+</pre>
+        <h3 id="q2">2. Enter an array from user and print the array in reverse order ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+void main()  {
+    int array[5], i;
+    printf("Q2 - Enter 5 array elements: ");
+    for (i = 0; i < 5; i++) scanf("%d", &array[i]);
+    printf("Array in reverse: ");
+    for (i = 4; i >= 0; i--) printf("%d ", array[i]);
+    printf("\n");
+}
+<a href="single-dimension-arrays.html"> see question list </a>
+</pre>
+        <h3 id="q3">3. Enter an array from user and copy the array into second array ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+
+void main()  {
+    int array1[5], array2[5], i;
+    printf("Q3 - Enter 5 elements for array1: ");
+    for (i = 0; i < 5; i++) scanf("%d", &array1[i]);
+    for (i = 0; i < 5; i++) array2[i] = array1[i];
+    printf("Copied array2: ");
+    for (i = 0; i < 5; i++) printf("%d ", array2[i]);
+    printf("\n");
+}
+<a href="single-dimension-arrays.html"> see question list </a>
+            </pre>
+        <h3 id="q4">4. Enter an array from user and copy it into another array in reverse order ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+
+void main()  {
+    int array1[5], array2[5], i;
+    printf("Q4 - Enter 5 elements for array1: ");
+    for (i = 0; i < 5; i++) scanf("%d", &array1[i]);
+    for (i = 0; i < 5; i++) array2[i] = array1[4 - i];
+    printf("Reversed array2: ");
+    for (i = 0; i < 5; i++) printf("%d ", array2[i]);
+    printf("\n");
+}
+<a href="single-dimension-arrays.html"> see question list </a>
+    </pre>
+        <h3 id="q5">5. Enter an array from user and print the number which is even ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+
+void main()  {
+    int array[5], i;
+    printf("Q5 - Enter 5 array elements: ");
+    for (i = 0; i < 5; i++) scanf("%d", &array[i]);
+    printf("Even numbers: ");
+    for (i = 0; i < 5; i++) if (array[i] % 2 == 0) printf("%d ", array[i]);
+    printf("\n");
+}
+<a href="single-dimension-arrays.html"> see question list </a>
+            </pre>
+        <h3 id="q6">6. Enter an array from user and print the number which is positive ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+
+
+void main()  {
+    int array[5], i;
+    printf("Q6 - Enter 5 array elements: ");
+    for (i = 0; i < 5; i++) scanf("%d", &array[i]);
+    printf("Positive numbers: ");
+    for (i = 0; i < 5; i++) if (array[i] > 0) printf("%d ", array[i]);
+    printf("\n");
+}
+
+<a href="single-dimension-arrays.html"> see question list </a>
+            </pre>
+        <h3 id="q7">7. Enter an array from user and square all the values of array ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+
+void main()  {
+    int array[5], i;
+    printf("Q7 - Enter 5 array elements: ");
+    for (i = 0; i < 5; i++) scanf("%d", &array[i]);
+    for (i = 0; i < 5; i++) array[i] *= array[i];
+    printf("Squared values: ");
+    for (i = 0; i < 5; i++) printf("%d ", array[i]);
+    printf("\n");
+}
+
+<a href="single-dimension-arrays.html"> see question list </a>
+  </pre>
+        <h3 id="q8">8. Enter 5 values of array from user and print odd number of array ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+
+void main()  {
+    int array[5], i;
+    printf("Q8 - Enter 5 array elements: ");
+    for (i = 0; i < 5; i++) scanf("%d", &array[i]);
+    printf("Odd numbers: ");
+    for (i = 0; i < 5; i++) if (array[i] % 2 != 0) printf("%d ", array[i]);
+    printf("\n");
+}
+
+<a href="single-dimension-arrays.html"> see question list </a>
+  </pre>
+        <h3 id="q9">9. Enter 5 values of array from user and add all values ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+
+     void main()  {
+    int array[5], i, sum = 0;
+    printf("Q9 - Enter 5 array elements: ");
+    for (i = 0; i < 5; i++) scanf("%d", &array[i]);
+    for (i = 0; i < 5; i++) sum += array[i];
+    printf("Sum of values: %d\n", sum);
+}
+ 
+     <a href="single-dimension-arrays.html"> see question list </a>   
+
+  </pre>
+        <h3 id="q10">10. Enter 5 values of array from user, enter a value from user and search this value in array, if value is found then print “found” or not then print “not found”?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+
+void main()  {
+    int array[5], i, key, found = 0;
+    printf("Q10 - Enter 5 array elements: ");
+    for (i = 0; i < 5; i++) scanf("%d", &array[i]);
+    printf("Enter value to search: ");
+    scanf("%d", &key);
+    for (i = 0; i < 5; i++) if (array[i] == key) { found = 1; break; }
+    if (found) printf("Found\n"); else printf("Not Found\n");
+}
+
+<a href="single-dimension-arrays.html"> see question list </a>
+
+  </pre>
+        <h3 id="q11">11. Enter five values of array and sort in ascending order ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+
+
+void main() {
+    int array[5], i, j, temp;
+    printf("Q11 - Enter 5 array elements: ");
+    for (i = 0; i < 5; i++) scanf("%d", &array[i]);
+    for (i = 0; i < 5; i++)
+        for (j = i + 1; j < 5; j++)
+            if (array[i] > array[j]) {
+                temp = array[i]; array[i] = array[j]; array[j] = temp;
+            }
+    printf("Array in ascending order: ");
+    for (i = 0; i < 5; i++) printf("%d ", array[i]);
+    printf("\n");
+}
+
+<a href="single-dimension-arrays.html"> see question list </a>
+
+  </pre>
+        <h3 id="q12">12. Find maximum values of array  ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+
+void main()  {
+    int array[5], i, max;
+    printf("Q12 - Enter 5 array elements: ");
+    for (i = 0; i < 5; i++) scanf("%d", &array[i]);
+    max = array[0];
+    for (i = 1; i < 5; i++) if (array[i] > max) max = array[i];
+    printf("Maximum value: %d\n", max);
+}
+<a href="single-dimension-arrays.html"> see question list </a>
+
+  </pre>
+        <h3 id="q13">13. Find minimum values of array ?</h3>
+        <pre class="code-area">#include &lt;stdio.h&gt;
+
+void main() {
+    int array[5], i, min;
+    printf("Q13 - Enter 5 array elements: ");
+    for (i = 0; i < 5; i++) scanf("%d", &array[i]);
+    min = array[0];
+    for (i = 1; i < 5; i++) if (array[i] < min) min = array[i];
+    printf("Minimum value: %d\n", min);
+}
+<a href="single-dimension-arrays.html"> see question list </a>
+    </pre>    
+        <!-- ...etc... -->
+    </div>
+</body>
+</html>

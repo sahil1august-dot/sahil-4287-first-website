@@ -1,0 +1,296 @@
+<!-- functions.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUNCTIONS | C Programming Questions</title>
+</head>
+<body>
+    <img src="function.png" alt="C Programming logo"><br>
+<br>
+<br>
+            <a href="index.html">← C Programming Questions</a>
+        </div>
+        <h2>FUNCTIONS</h2>
+<ol "question-list">
+            <li><a href="#q1">Write a program to enter 2 number from the users add them and display the answer, again enter 2 number from the user subtract...</a></li>
+            <li><a href="#q2">Write a program to enter 10 number from the user add the number and display the answer ?</a></li>
+            <li><a href="#q3">Write a program to return an array from function ?</a></li>
+            <li><a href="#q4">Making following program using local and global variable ? Factorial , Reverse , Palindrome , Prime numbers, Armstrong , Fibonacci</a></li>
+            <li><a href="#q5">Swap numbers using Call by address ?</a></li>
+            <li><a href="#q6">Swap numbers using Call by function ?</a></li>
+            <li><a href="#q7">Make function for find out power of number, enter the number and power from user ?</a></li>
+            <li><a href="#q8">Make function for find out Cube a user entered number ?</a></li>
+        <h3 id="q1">1. Write a program to enter 2 number from the users add them and display the answer, again enter 2 number from the user subtract them ...</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+int input1() {
+int x;
+printf("Enter the number: ");
+scanf("%d", &x);
+return x;
+}
+
+void output1(int r) {
+printf("%d", r);
+}
+
+void add1() {
+int x, y, z;
+x = input1();
+y = input1();
+z = x + y;
+output1(z);
+}
+
+void sub1() {
+int x, y, z;
+x = input1();
+y = input1();
+z = x - y;
+output1(z);
+}
+
+void main1() {
+clrscr();
+printf("Addition\n");
+add1();
+printf("\nSubtraction\n");
+sub1();
+}
+
+<a href="functions.html">see question list</a>
+</pre>
+        <h3 id="q2">2. Write a program to enter 10 number from the user add the number and display the answer ?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+
+int num() {
+int x;
+scanf("%d", &x);
+return x;
+}
+
+void main2() {
+int i, nums[10];
+clrscr();
+for (i = 0; i <= 9; i++) {
+printf("Enter number %d: ", i + 1);
+nums[i] = num2();
+}
+int sum = 0;
+for (i = 0; i <= 9; i++) {
+sum += nums[i];
+}
+printf("\nTotal of 10 numbers = %d\n", sum);
+}
+<a href="functions.html">see question list</a>
+
+</pre>
+        <h3 id="q3">3. Write a program to return an array from function ?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+
+
+char fun(int i) {
+char array[10];
+int x;
+for (x = 0; x <= 9; x++) {
+array[x] = x + 1;
+}
+return array[i];
+}
+
+void main3() {
+int i;
+char array[10];
+clrscr();
+for (i = 0; i <= 9; i++) {
+array[i] = fun3(i);
+}
+for (i = 0; i <= 9; i++) {
+printf("Number %d: %d\n", i + 1, array[i]);
+}
+}
+<a href="functions.html">see question list</a>
+</pre>
+        <h3 id="q4">4. Making following program using local and global variable ? Factorial , Reverse , Palindrome , Prime numbers, Armstrong , Fibonacci</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+
+int global_num4;
+
+void factorial4() {
+int i, fact = 1;
+for (i = 1; i <= global_num4; i++)
+fact *= i;
+printf("Factorial of %d = %d\n", global_num4, fact);
+}
+
+void reverse4() {
+int rev = 0, temp = global_num4;
+while (temp != 0) {
+rev = rev * 10 + temp % 10;
+temp /= 10;
+}
+printf("Reverse of %d = %d\n", global_num4, rev);
+}
+
+void palindrome4() {
+int rev = 0, temp = global_num4;
+while (temp != 0) {
+rev = rev * 10 + temp % 10;
+temp /= 10;
+}
+if (rev == global_num4)
+printf("%d is a palindrome\n", global_num4);
+else
+printf("%d is not a palindrome\n", global_num4);
+}
+
+void prime4() {
+int i, flag = 0;
+for (i = 2; i <= global_num4 / 2; i++) {
+if (global_num4 % i == 0) {
+flag = 1;
+break;
+}
+}
+if (global_num4 <= 1)
+printf("%d is not a prime number\n", global_num4);
+else if (flag == 0)
+printf("%d is a prime number\n", global_num4);
+else
+printf("%d is not a prime number\n", global_num4);
+}
+
+void armstrong4() {
+int temp = global_num4, sum = 0, rem, digits = 0;
+while (temp != 0) {
+digits++;
+temp /= 10;
+}
+temp = global_num4;
+while (temp != 0) {
+rem = temp % 10;
+sum += pow(rem, digits);
+temp /= 10;
+}
+if (sum == global_num4)
+printf("%d is an Armstrong number\n", global_num4);
+else
+printf("%d is not an Armstrong number\n", global_num4);
+}
+
+void fibonacci4() {
+int i, t1 = 0, t2 = 1, next;
+printf("Fibonacci series up to %d terms: ", global_num4);
+for (i = 1; i <= global_num4; i++) {
+printf("%d ", t1);
+next = t1 + t2;
+t1 = t2;
+t2 = next;
+}
+printf("\n");
+}
+
+void main() {
+global_num4 = 5;
+factorial4();
+reverse4();
+palindrome4();
+prime4();
+armstrong4();
+fibonacci4();
+}
+<a href="functions.html">see question list</a>
+</pre>
+        <h3 id="q5">5. Swap numbers using Call by address ?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+
+void swap_address6(int *a, int *b) {
+int temp = *a;
+*a = *b;
+*b = temp;
+}
+
+void main() {
+int x = 10, y = 20;
+printf("Before swapping: x=%d, y=%d\n", x, y);
+swap_address6(&x, &y);
+printf("After swapping: x=%d, y=%d\n", x, y);
+}
+<a href="functions.html">see question list</a>
+
+</pre>
+        <h3 id="q6">6. Swap numbers using Call by function ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+
+void swap_function8(int a, int b, int *x, int *y) {
+int temp = a;
+a = b;
+b = temp;
+*x = a;
+*y = b;
+}
+
+void main() {
+int a = 15, b = 25;
+printf("Before swapping: a=%d, b=%d\n", a, b);
+swap_function8(a, b, &a, &b);
+printf("After swapping: a=%d, b=%d\n", a, b);
+}
+<a href="functions.html">see question list</a>
+</pre>
+        <h3 id="q7">7. Make function for find out power of number, enter the number and power from user ?</h3>
+        <pre >#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+
+int power5(int n, int p) {
+int x = 1, i;
+for (i = 0; i < p; i++)
+x *= n;
+return x;
+}
+
+void main() {
+int n, p, res;
+clrscr();
+printf("Enter base: ");
+scanf("%d", &n);
+printf("Enter exponent: ");
+scanf("%d", &p);
+res = power5(n, p);
+printf("Result = %d\n", res);
+}
+<a href="functions.html">see question list</a>
+
+</pre>
+        <h3 id="q8">8. Make function for find out Cube a user entered number ?</h3>
+        <pre>#include &lt;stdio.h&gt;#include &lt;conio.h&gt;
+
+
+
+int cube(int n) {
+int x = 1, i;
+for (i = 0; i < 3; i++)
+x *= n;
+return x;
+}
+
+void main7() {
+int n, res;
+clrscr();
+printf("Enter number: ");
+scanf("%d", &n);
+res = cube7(n);
+printf("Cube = %d\n", res);
+}
+<a href="functions.html">see question list</a>
+</pre>
+    </div>
+</body>
+</html>
